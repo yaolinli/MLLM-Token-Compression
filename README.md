@@ -26,6 +26,7 @@
 - [Benchmark](): An overview of our proposed benchmark for MLLM token compression .
 
 ## 🔥 News
+- **[2026.01.26]** Our survey was featured in [机器之心 (Synced)](https://mp.weixin.qq.com/s/C5Wb6n1l0s9e1GZ47dIGAQ)!
 - **[2025.12.18]** We've released the [first version (v1.0)](https://www.techrxiv.org/doi/full/10.36227/techrxiv.176823010.07236701/v1) of the survey, which can be downloaded [here](https://github.com/yaolinli/MLLM-Token-Compression/releases/download/v1.0_2512/Towards.Efficient.Multimodal.Large.Language.Models.-.A.Survey.on.Token.Compression.-.v2512.pdf).
 - **[2025.11.26]** We've released the repository! 
 
